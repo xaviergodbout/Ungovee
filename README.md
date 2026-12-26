@@ -1,6 +1,6 @@
 [![x-g logo](https://github.com/user-attachments/assets/747c69e5-1165-48f2-b535-44608a8b7de1)](https://x-g.ca/)
 
-# Ungovee
+# <img src="./docs/icon.png" alt="" width="48" align="absmiddle"> Ungovee
 
 > An Android app that controls Govee lights over Bluetooth, without the Govee app, an account, or internet access.
 
@@ -43,6 +43,8 @@ To sign a release, create `signing.properties` next to this file with `storeFile
 ## Credits
 
 The model table and protocol details come from [govee-ble-local](https://github.com/Brady-Woods/govee-ble-local), used under the [MIT License](./licenses/govee-ble-local.txt). [govee-homeassistant](https://github.com/lasswellt/govee-homeassistant), [Govee-Reverse-Engineering](https://github.com/egold555/Govee-Reverse-Engineering), and [govee-py](https://github.com/wez/govee-py) also helped.
+
+This app was generated with [Claude](https://claude.com/claude-code).
 
 This project is not affiliated with Govee.
 
