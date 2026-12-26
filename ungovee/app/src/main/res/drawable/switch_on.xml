@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="52dp" android:height="32dp"
+    android:viewportWidth="52" android:viewportHeight="32">
+    <path android:fillColor="@color/widget_accent"
+        android:pathData="M16,0h20a16,16 0,0 1,0 32h-20a16,16 0,0 1,0 -32z" />
+    <path android:fillColor="@color/widget_on_accent"
+        android:pathData="M36,4a12,12 0,1 1,0 24a12,12 0,1 1,0 -24z" />
+    <path android:fillColor="@color/widget_accent"
+        android:pathData="M34.2,18.8l-2.8,-2.8l-1,0.95l3.8,3.8l8,-8l-0.95,-0.95z" />
+</vector>

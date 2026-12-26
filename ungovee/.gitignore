@@ -1,0 +1,17 @@
+# Build output
+.gradle/
+.kotlin/
+build/
+*.apk
+*.aab
+
+# This computer only
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Signing key and passwords: never commit these
+signing.properties
+*.jks
+*.keystore
