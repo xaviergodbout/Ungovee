@@ -24,6 +24,8 @@ Add a widget for one light, or one that lists every light with a switch for all 
 
 ## Install
 
+[![Download the APK](https://img.shields.io/badge/Download-APK-222?style=for-the-badge)](../../releases/latest)
+
 Ungovee needs Android 12 or later. Download the APK on your phone, open it, and allow the "Nearby devices" permission.
 
 A light accepts one Bluetooth connection at a time, so close the Govee app before you scan. The app has color commands for more than 380 Govee models, but most have not been tested. If a light switches on and off but shows the wrong colors, open it and choose **Fix wrong colors** from the menu.
